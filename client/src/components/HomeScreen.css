@@ -1,0 +1,9 @@
+.subcontractor-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-indicator {
+  margin-left: 1rem;
+}
+

@@ -1,0 +1,14 @@
+client/
+node_modules/
+.git/
+.vercel/
+*.log
+.env.local
+.DS_Store
+vercel.json
+.vercelignore
+.gitignore
+README.md
+*.md
+
+

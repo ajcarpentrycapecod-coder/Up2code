@@ -1,0 +1,16 @@
+node_modules
+.git
+*.log
+.env
+.env.local
+server/uploads
+server/*.db
+*.md
+test-*.js
+*-database.js
+fix-*.js
+DATABASE_FIX.md
+SUPABASE_*.md
+
+
+

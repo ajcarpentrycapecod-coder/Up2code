@@ -1,0 +1,14 @@
+{
+  "watch": ["server"],
+  "ext": "js,json",
+  "ignore": ["server/uploads/*", "server/*.db", "node_modules/*", "server/*-database.js", "server/test-*.js", "server/fix-*.js"],
+  "exec": "node server/index.js",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "verbose": true
+}
+
+
+
+

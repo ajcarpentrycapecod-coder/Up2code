@@ -1,0 +1,6 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="45" font-family="serif" font-size="42" font-weight="bold" fill="white">AJ</text>
+  <text x="60" y="45" font-family="serif" font-size="18" fill="white">Home Builders</text>
+  <line x1="60" y1="48" x2="200" y2="48" stroke="white" stroke-width="1"/>
+</svg>
+

@@ -1,0 +1,28 @@
+.subcontractor-details {
+  margin-top: 1rem;
+}
+
+.subcontractor-details p {
+  margin-bottom: 0.5rem;
+  color: #666;
+}
+
+.certificate-history {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.certificate-history-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #f9f9f9;
+}
+
+.certificate-history-item p {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
